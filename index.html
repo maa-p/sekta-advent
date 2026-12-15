@@ -29,6 +29,7 @@
     .walkthrough{border-top:1px solid #ead4a638;padding-top:27px}
     .walkthrough h2{font-size:32px}
     .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px 35px;margin:18px 0 14px;padding-left:1.25em;line-height:1.5}
+    .project-summary{margin-bottom:32px}.steps strong{display:block;color:#f9d89d;margin-bottom:4px}
     .note{margin:15px 0 0;line-height:1.5;color:#d6cab2;font-size:14px}
     @media(max-width:700px){.page{padding-top:22px}.hero{grid-template-columns:1fr;gap:0}.art{width:min(90%,460px);justify-self:center;margin-top:14px}.steps{grid-template-columns:1fr;gap:8px}.header-label{font-size:10px}.lead{margin:16px 0 18px}}
   </style>
@@ -43,13 +44,21 @@
       <div class="text">
         <p class="period">18 декабря — 1 января</p>
         <h1 id="title">Новогодний <em>адвент</em></h1>
-        <p class="lead">Праздничный попап #Sekta с 15 шарами. Каждый день на ёлке открывается один подарок.</p>
+        <p class="lead">Новогодний проект #Sekta для посетителей сайта. С 18 декабря по 1 января можно каждый день открыть шар на ёлке и забрать подарок.</p>
         <a class="cta" href="demo.html">Открыть демо <span aria-hidden="true">↗</span></a>
       </div>
       <div class="art" aria-hidden="true">
         <img class="tree" src="tree.webp" alt="">
         <img class="crystal" src="crystal.webp" alt="">
       </div>
+    </section>
+    <section class="walkthrough project-summary" aria-labelledby="project-summary">
+      <h2 id="project-summary">Как устроен адвент</h2>
+      <ol class="steps">
+        <li><strong>Плашка на сайте.</strong> Посетитель может открыть адвент в любой момент или свернуть плашку до значка.</li>
+        <li><strong>Ёлка с 15 шарами.</strong> По клику на плашку раскрывается ёлка. Шар сегодняшнего дня мягко пульсирует, у остальных есть подсказки по датам.</li>
+        <li><strong>Экран подарка.</strong> Сегодняшний шар открывает тренировку, гайд или промокод. К подарку можно вернуться в тот же день.</li>
+      </ol>
     </section>
     <section class="walkthrough" aria-labelledby="walkthrough">
       <h2 id="walkthrough">Как посмотреть</h2>
