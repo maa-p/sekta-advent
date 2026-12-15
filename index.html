@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Интерактивный прототип новогоднего адвента #Sekta. Плашка на сайте, ёлка с 15 шарами и экран подарка.">
+  <title>Новогодний адвент #Sekta — демо проекта</title>
+  <style>
+    :root{color:#fff2d8;background:#11231f;font-family:system-ui,sans-serif;color-scheme:dark}
+    *{box-sizing:border-box}
+    body{margin:0;background:radial-gradient(ellipse at 78% 18%,#384738 0,transparent 57%),#11231f}
+    .page{max-width:1240px;margin:auto;padding:34px clamp(21px,6vw,76px) 66px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:14px;border-bottom:1px solid #ead4a638;padding:0 0 19px}
+    .brand{font-size:23px;font-weight:800;letter-spacing:-.07em}
+    .header-label,.period{font-size:12px;letter-spacing:.11em;text-transform:uppercase;color:#e9c991}
+    .hero{display:grid;grid-template-columns:1fr 1fr;gap:clamp(15px,5vw,58px);align-items:center;padding:28px 0 39px}
+    .text{position:relative;z-index:1}
+    h1,h2{font-family:Georgia,serif;font-weight:500;margin:0}
+    h1{font-size:clamp(45px,7.4vw,91px);line-height:.91;letter-spacing:-.06em}
+    h1 em{display:block;color:#e7c48a;font-weight:500}
+    .lead{font-size:clamp(16px,2vw,21px);line-height:1.48;max-width:34ch;color:#f5e9d2;margin:22px 0}
+    .cta{display:inline-flex;align-items:center;gap:14px;min-height:48px;border:1px solid #f3d697;border-radius:7px;padding:11px 17px;background:#efd39b;color:#253127;font-weight:750;text-decoration:none}
+    .cta:hover{background:#ffe7b6}
+    .cta:focus-visible{outline:3px solid #fff1c7;outline-offset:5px}
+    .art{position:relative;min-width:0;display:grid;place-items:center;aspect-ratio:1}
+    .art::before{content:"";position:absolute;inset:9%;border-radius:50%;background:radial-gradient(ellipse,#deaa6866,transparent 69%)}
+    .tree{position:relative;display:block;width:100%;height:auto;filter:drop-shadow(0 11px 30px #03151286)}
+    .crystal{position:absolute;width:25%;height:auto;right:1%;top:5%;rotate:14deg;filter:drop-shadow(0 0 12px #ffc77f66)}
+    .walkthrough{border-top:1px solid #ead4a638;padding-top:27px}
+    .walkthrough h2{font-size:32px}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px 35px;margin:18px 0 14px;padding-left:1.25em;line-height:1.5}
+    .note{margin:15px 0 0;line-height:1.5;color:#d6cab2;font-size:14px}
+    @media(max-width:700px){.page{padding-top:22px}.hero{grid-template-columns:1fr;gap:0}.art{width:min(90%,460px);justify-self:center;margin-top:14px}.steps{grid-template-columns:1fr;gap:8px}.header-label{font-size:10px}.lead{margin:16px 0 18px}}
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <span class="brand">#sekta</span>
+      <span class="header-label">Интерактивный прототип</span>
+    </header>
+    <section class="hero" aria-labelledby="title">
+      <div class="text">
+        <p class="period">18 декабря — 1 января</p>
+        <h1 id="title">Новогодний <em>адвент</em></h1>
+        <p class="lead">Праздничный попап #Sekta с 15 шарами. Каждый день на ёлке открывается один подарок.</p>
+        <a class="cta" href="demo.html">Открыть демо <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="art" aria-hidden="true">
+        <img class="tree" src="tree.webp" alt="">
+        <img class="crystal" src="crystal.webp" alt="">
+      </div>
+    </section>
+    <section class="walkthrough" aria-labelledby="walkthrough">
+      <h2 id="walkthrough">Как посмотреть</h2>
+      <ol class="steps">
+        <li>Нажать на плашку адвента внизу страницы.</li>
+        <li>Нажать на шар дня, чтобы увидеть экран подарка.</li>
+        <li>Переключить дату в демо, чтобы проверить подсказки и другие экраны.</li>
+      </ol>
+      <p class="note">Подарки, кнопки и промокоды здесь демонстрационные.</p>
+    </section>
+  </main>
+</body>
+</html>
